@@ -1,9 +1,9 @@
 {
   "id": "vertical-reader",
-  "name": "直排閱讀 Vertical Reader",
+  "name": "Vertical Reader",
   "version": "1.3.2",
   "minAppVersion": "1.5.0",
-  "description": "以直排電子書形式閱讀中文筆記",
+  "description": "Read Chinese notes vertically, right to left, like a printed book.",
   "author": "lehko",
   "isDesktopOnly": false
 }
