@@ -1,0 +1,22 @@
+.vr-root.view-content { display: flex; flex-direction: column; overflow: hidden; padding: var(--vr-margin, 24px); padding-bottom: var(--vr-bottom, 100px); }
+.vr-viewport { flex: 1; min-height: 0; overflow: hidden; touch-action: none; }
+.vr-flow { writing-mode: vertical-rl; text-orientation: mixed; column-fill: auto; line-break: strict; }
+.vr-flow p { margin: 0; text-indent: 2em; }
+.vr-flow h1, .vr-flow h2, .vr-flow h3, .vr-flow h4 { margin: 0 1em; line-height: 1.5; }
+.vr-flow img { max-width: 80vw; max-height: 60vh; }
+.vr-flow ul, .vr-flow ol { padding: 0; padding-inline-start: 2em; margin: 0; }
+.vr-flow blockquote { margin: 0 1em; padding: 0; padding-inline-start: 2em; border: 0; }
+.vr-flow pre { white-space: pre-wrap; }
+.vr-flow .copy-code-button { display: none; }
+.vr-status { text-align: center; font-size: 12px; color: var(--text-muted); padding-top: 6px; }
+.vr-flow h1.vr-title { margin: 0; margin-block-end: 1em; font-size: 1.5em; }
+.vr-rtl-title { direction: rtl; unicode-bidi: bidi-override; }
+.vr-editor { flex: 1; min-height: 0; width: 100%; writing-mode: vertical-rl; resize: none; border: 0; border-radius: 0; box-shadow: none; padding: 0; line-height: 2em; overflow-x: auto; background-color: transparent; background-image: repeating-linear-gradient(to left, transparent 0, transparent calc(2em - 1px), var(--background-modifier-border) calc(2em - 1px), var(--background-modifier-border) 2em); background-attachment: local; }
+textarea.vr-editor:focus { box-shadow: none; }
+.vr-viewport.vr-scroll { writing-mode: vertical-rl; overflow-x: auto; overflow-y: hidden; touch-action: pan-x; }
+.vr-status { display: flex; justify-content: space-between; align-items: center; }
+.vr-status button { min-width: 64px; }
+.vr-ltr .vr-flow, .vr-ltr .vr-viewport.vr-scroll, .vr-ltr textarea.vr-editor { writing-mode: vertical-lr; }
+.vr-ltr textarea.vr-editor { background-image: repeating-linear-gradient(to right, transparent 0, transparent calc(2em - 1px), var(--background-modifier-border) calc(2em - 1px), var(--background-modifier-border) 2em); }
+.vr-viewport, .vr-flow { user-select: text; -webkit-user-select: text; }
+.vr-root .vr-flow, .vr-root .vr-flow * { user-select: text !important; -webkit-user-select: text !important; -webkit-touch-callout: default; }
